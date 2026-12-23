@@ -16,6 +16,15 @@ st.set_page_config(
     page_icon="❤️‍🩹"
 )
 
+# Header with two logos
+col1, col2, col3 = st.columns([1, 4, 1])
+
+with col1:
+    st.image("innomaticslogo.png", width=200)
+
+with col3:
+    st.image("vishnulogo.jpg", width=200)
+    
 st.title("❤️‍🩹Health Assistant")
 st.caption("Ask general health-related questions")
 
